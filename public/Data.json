@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "city": "Dhaka",
+    "temp": 32,
+    "condition": "Sunny",
+    "humidity": 60,
+    "windSpeed": 15,
+    "feelsLike": 34,
+    "icon": "☀️",
+    "updatedAt": "2026-03-18T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "city": "Chittagong",
+    "temp": 30,
+    "condition": "Cloudy",
+    "humidity": 70,
+    "windSpeed": 12,
+    "feelsLike": 31,
+    "icon": "☁️",
+    "updatedAt": "2026-03-18T10:05:00Z"
+  },
+  {
+    "id": 3,
+    "city": "Sylhet",
+    "temp": 28,
+    "condition": "Rainy",
+    "humidity": 85,
+    "windSpeed": 10,
+    "feelsLike": 29,
+    "icon": "🌧️",
+    "updatedAt": "2026-03-18T10:10:00Z"
+  },
+  {
+    "id": 4,
+    "city": "Rajshahi",
+    "temp": 35,
+    "condition": "Hot",
+    "humidity": 50,
+    "windSpeed": 8,
+    "feelsLike": 37,
+    "icon": "🔥",
+    "updatedAt": "2026-03-18T10:15:00Z"
+  },
+  {
+    "id": 5,
+    "city": "Khulna",
+    "temp": 31,
+    "condition": "Windy",
+    "humidity": 65,
+    "windSpeed": 25,
+    "feelsLike": 32,
+    "icon": "🌬️",
+    "updatedAt": "2026-03-18T10:20:00Z"
+  },
+  {
+    "id": 6,
+    "city": "Barisal",
+    "temp": 29,
+    "condition": "Rainy",
+    "humidity": 80,
+    "windSpeed": 10,
+    "feelsLike": 30,
+    "icon": "🌧️",
+    "updatedAt": "2026-03-18T10:25:00Z"
+  },
+  {
+    "id": 7,
+    "city": "Rangpur",
+    "temp": 27,
+    "condition": "Foggy",
+    "humidity": 90,
+    "windSpeed": 5,
+    "feelsLike": 27,
+    "icon": "🌫️",
+    "updatedAt": "2026-03-18T10:30:00Z"
+  },
+  {
+    "id": 8,
+    "city": "Mymensingh",
+    "temp": 30,
+    "condition": "Sunny",
+    "humidity": 60,
+    "windSpeed": 15,
+    "feelsLike": 31,
+    "icon": "☀️",
+    "updatedAt": "2026-03-18T10:35:00Z"
+  },
+  {
+    "id": 9,
+    "city": "Comilla",
+    "temp": 31,
+    "condition": "Cloudy",
+    "humidity": 65,
+    "windSpeed": 12,
+    "feelsLike": 32,
+    "icon": "☁️",
+    "updatedAt": "2026-03-18T10:40:00Z"
+  },
+  {
+    "id": 10,
+    "city": "Noakhali",
+    "temp": 29,
+    "condition": "Windy",
+    "humidity": 70,
+    "windSpeed": 20,
+    "feelsLike": 30,
+    "icon": "🌬️",
+    "updatedAt": "2026-03-18T10:45:00Z"
+  },
+  {
+    "id": 11,
+    "city": "Cox's Bazar",
+    "temp": 28,
+    "condition": "Sunny",
+    "humidity": 60,
+    "windSpeed": 10,
+    "feelsLike": 29,
+    "icon": "☀️",
+    "updatedAt": "2026-03-18T10:50:00Z"
+  },
+  {
+    "id": 12,
+    "city": "Jessore",
+    "temp": 33,
+    "condition": "Hot",
+    "humidity": 55,
+    "windSpeed": 8,
+    "feelsLike": 35,
+    "icon": "🔥",
+    "updatedAt": "2026-03-18T10:55:00Z"
+  }
+]
